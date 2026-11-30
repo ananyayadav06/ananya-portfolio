@@ -1,0 +1,12 @@
+document.getElementById("myForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+
+    document.getElementById("result").innerHTML =
+        "Thank you " + name + "! Form submitted successfully.";
+
+    this.reset();
+
+});
